@@ -1,0 +1,241 @@
+
+:root{
+    --bgColor:#141212;
+    --primaryColor:#EF1171;
+    --txtColor:white;
+}
+*{
+    padding: 0;
+    margin: 0;
+
+}
+body{
+    background-color: var(--bgColor);
+    color: var(--txtColor);
+       /* overflow-x: hidden; */
+    width: 1440px;
+    box-sizing: border-box;
+}
+
+section, footer{
+    padding: 5vw 8.6vw;
+    box-sizing: border-box;
+    gap: 7.8vw;
+}
+nav{
+    height: 12vh;
+    gap: 96px;
+    position: fixed;
+    z-index: 1000;
+    align-self: center;
+}
+nav ul{
+    gap: 2vw;
+    border: 1.5px solid var(--primaryColor);
+    border-radius: 50px;
+    padding: 8px 32px;
+}
+li, button{
+    cursor: pointer;
+}
+nav ul li.active {
+    color: var(--primaryColor);
+}
+.btn{
+    border: 2px solid var(--primaryColor);
+    padding: 8px 24px;
+    border-radius: 8px;
+    background-color: var(--bgColor);
+    color: var(--txtColor);
+    gap: 12px;
+    width: fit-content;
+    transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover{
+    transform: translateY(-2px) scale(1.02);
+    background-color: var(--primaryColor);
+    color: #fff;
+    box-shadow: 0 16px 30px rgba(239, 17, 113, 0.18);
+}
+
+.intro p{
+   position: absolute;
+
+}
+
+.show-on-scroll,
+.animate-card,
+.animate-fade-in,
+.animate-hero{
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.show-on-scroll.visible,
+.animate-card.visible,
+.animate-fade-in.visible,
+.animate-hero.visible{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.animate-hero{
+    transition-duration: 1s;
+}
+
+.animate-card{
+    transform: translateY(24px) scale(0.98);
+}
+
+.animate-card.visible{
+    transform: translateY(0) scale(1);
+}
+
+nav ul li:hover,
+.socialbtns a:hover,
+.skill:hover,
+.service-item:hover,
+.project-item:hover{
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+nav ul li:hover{
+    color: var(--primaryColor);
+}
+
+.socialbtns a:hover{
+    transform: scale(1.08);
+    box-shadow: 0 8px 20px rgba(255, 255, 255, 0.12);
+}
+
+.skill:hover,
+.service-item:hover,
+.project-item:hover{
+    transform: translateY(-6px) scale(1.01);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+.picbox img{
+    transition: transform 0.35s ease;
+}
+
+.picbox img:hover{
+    transform: scale(1.02) rotate(0.5deg);
+}
+
+.contact input:focus,
+.contact textarea:focus{
+    outline: none;
+    border-color: #fff;
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+section h2,
+.skills-intro p,
+.service-item p,
+.project-item,
+.skill,
+.contact form button{
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+.intro h2{
+    width: 100%;
+}
+.name{
+    font-size: 96px;
+    display: flex;
+    gap: 12px;
+}
+.name span{
+    color: var(--primaryColor);
+}
+.intro-detail{
+    font-size: 1rem;
+    
+}
+.introbtns .btn{
+    background-color: var(--primaryColor);
+}
+.socialbtns a {
+    width: 32px;
+    height: 32px;
+    background-color: var(--txtColor);
+    border-radius: 50%;
+}
+.socialbtns a img{
+    width: 16px;
+    height: 16px;
+}.skills{
+    background-color: var(--primaryColor);
+   
+}
+.skills-box{
+     gap: 24px;
+}
+.skill{
+background-color: var(--bgColor);
+padding: 32px 12px;
+border-radius: 50px;
+gap: 12px;
+}
+section p{
+    text-align: center;
+}
+.service-item {
+    width: 100%;
+    border:2px solid var(--primaryColor);
+    gap:74px;
+    padding:24px;
+}
+.project-item{
+    width: 23vw;
+    height: 56vh;
+    background-color: rgb(236, 235, 235);
+    border-radius: 12px;
+
+}
+.project-item:nth-child(1){
+    background-image: url('res/OIP\ \(1\).jpg');
+    background-position: center;
+     background-size: contain;
+    background-repeat: no-repeat;    
+}
+.project-item:nth-child(2){
+    background-image: url('res/OIP\ \(10\).webp');
+    background-position: center;
+    background-size: contain;
+    background-repeat: no-repeat;    
+}
+.project-item:nth-child(3){
+    background-image: url('res/OIP\ \(3\).webp');
+    background-position: center;
+     background-size: contain;
+    background-repeat: no-repeat;    
+}
+.projects button{
+    background-color: var(--primaryColor);
+   
+}
+.contact input, textarea, button{
+    width: 100%;
+    padding: 2vw;
+    border: 1px solid var(--primaryColor);
+    box-sizing: border-box;
+    background-color: rgba(27, 27, 27, 0.288);
+    border-radius: 34px;
+    color: white;
+}
+.contact form button{
+      background-color: var(--primaryColor);
+      font-size: 1.1rem;
+      font-weight: bold;
+      padding: 1.2vw 2vw;
+}
+footer{
+    justify-content: space-between;
+}
+footer ul{
+    border: none;
+}

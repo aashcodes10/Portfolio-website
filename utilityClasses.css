@@ -1,0 +1,38 @@
+
+.flex{
+    display: flex;
+}
+.flex-col{
+    flex-direction: column;
+}
+.items-center{
+    align-items: center;
+}
+.justify-center{
+    justify-content: center;
+}
+.p-4{
+    padding: 8vw;
+}
+.g-2{
+    gap: 1.7vw;
+}
+.g-1{
+    gap:0.8vw;
+}
+
+li{
+    list-style: none;
+}
+.h{
+    min-height: 60vh;
+}
+.w-full{
+    width: 100%;
+}
+.w-half{
+    width: 50%;
+}
+.b{
+    border: 2px solid red;
+}
